@@ -1,0 +1,62 @@
+body {
+    font-family: Helvetica, sans-serif;
+    padding: 20px;
+    background-image: url(https://th.bing.com/th/id/R.809b9ae67c64b26787fc90166c872a97?rik=aGKDy%2bm%2bLDZzVg&pid=ImgRaw&r=0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    
+}
+form {
+    width: 300px;
+    padding: 20px;
+    border: 1px solid rgb(0, 0, 0) ;
+    border-radius: 10px;
+    display: flex;
+    flex-direction:  column;
+    align-items: flex-start;
+    gap: 5px; /* espaçamento entre campos*/
+}
+
+label {
+    font-weight: bold;
+    display: block; /*faz o elemento ocupar toda a largura disponível na linha */
+    margin-top: 10px;
+}
+.caixa {
+    margin: 25px auto;
+    display: flex; /* define o elemento como flexível */
+    justify-content: center; /* alinhar os elementos 'filhos' na direção do eixo principal*/
+    align-items: center; /* alinha os elementos 'filhos' ao longo do eixo transversal*/
+    height:  100vh; /* o elemento vai ocupar 100% da altura da janela do navegador */
+    flex-direction:  column; /* define a direção do eixo principal */
+}
+input[type=text], input[type=email], textarea{
+    width: 100px;
+    padding: 6px;
+    margin-top: 4px;
+    box-sizing: border-box;
+    order: 4px;
+    border:  1px solid #ffffff
+}
+
+textarea{
+    resize: vertical;
+    
+}
+
+button {
+    margin-top:  15px;
+    padding: 8px 12px;
+    background-color: rgb(22, 145, 138);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(25, 146, 140);
+}
